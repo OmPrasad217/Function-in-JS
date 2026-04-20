@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Eclipse Forge</title>
+</head>
+
+<body>
+    <center>
+        <h1 style="color: rgb(57, 155, 174);">Eclipse Forge</h1>
+        <p>Setting a default value to a function parameter.</p>
+        <p id="result"></p>
+
+        <script>
+            //Using modern default parameter
+            function myFunction(x,y = 25){
+                return x * y;
+            }
+
+            document.getElementById("result").innerHTML = myFunction(6);
+        </script>
+    </center>
+</body>
